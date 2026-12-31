@@ -1,0 +1,11 @@
+// What to do first, in order. Written so it can be followed under stress.
+export const CONTACTS = [
+  { name: 'Zambia Computer Incident Response Team (ZICTA)', what: 'Report hacking, scams and other cyber crime', phone: '7070', email: 'report@cirt.zm', web: 'https://www.cirt.zm/contact.php', note: 'Toll free in office hours.' },
+  { name: 'Zambia Cyber Security Agency', what: 'Report a breach, ransomware or a system break-in', web: 'https://www.csa.gov.zm' },
+];
+export const PLANS = {
+  ransom: { name: 'Files are locked or renamed', steps: ['Pull out the network cable and turn off Wi-Fi on that computer. Leave it on.', 'Unplug backup disks from every computer.', 'Take a photo of the message on the screen.', 'Don’t pay. Paying doesn’t guarantee you get files back.', 'Report it using the contacts here.', 'Have the computer wiped and set up again, then bring files back from a backup made before the attack.', 'Change every password, from a different and clean device.'] },
+  account: { name: 'Someone got into an account', steps: ['Change that password from a device you trust.', 'Choose “sign out everywhere” in the account’s security settings.', 'Turn on two-step sign-in.', 'Check for forwarding rules, new recovery numbers and messages you didn’t send.', 'Warn your contacts not to trust recent messages from you.', 'Change the password anywhere else you used it.'] },
+  money: { name: 'Money was stolen or sent to a scammer', steps: ['Phone your bank or mobile money provider now, on the number on your card or in its app. Ask them to freeze the payment.', 'Change your PIN.', 'Write down the time, amount, number and transaction ID.', 'Report it to the police and ask for a report number.', 'Report it using the contacts here.', 'Ignore anyone who offers to recover the money for a fee. That is a second scam.'] },
+  data: { name: 'Customer details leaked', steps: ['Close the hole: take the page, file or account offline.', 'Write down what leaked, whose it was, and when you found out.', 'Tell the Data Protection Commissioner. A Zambian law firm’s guide gives a limit of 24 hours under section 49 of the Data Protection Act, 2021. Get legal advice for your case.', 'Tell the people affected in plain words, and what they should do.', 'Report it using the contacts here.', 'Keep your notes. You may be asked for them.'] },
+};

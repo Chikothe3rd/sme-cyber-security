@@ -1,0 +1,9 @@
+{
+  "name": "sme-cyber-security",
+  "version": "1.0.0",
+  "description": "Finds attacks, scams and weak spots for small businesses in Zambia, and says what to do next",
+  "type": "module",
+  "private": true,
+  "bin": { "lockup": "cli.js" },
+  "scripts": { "start": "python3 -m http.server 8000", "test": "node --test" }
+}
