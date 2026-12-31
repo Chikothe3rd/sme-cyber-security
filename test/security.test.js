@@ -49,6 +49,7 @@ test('ordinary messages are left alone', () => {
 test('a warning about PINs doesn’t excuse a request in the next sentence', () => assert.equal(checkMessage('Never share your PIN. To verify, send your PIN to this number.').verdict, 'scam'));
 test('look-alike, hidden and shortened links are explained', () => {
   for (const l of ['http://zanac0.com.pay.xyz', 'https://zanaco.co.zm@evil.example/', 'http://203.0.113.5/a', 'https://xn--mtn-abc.com', 'mtn-promo.info']) assert.ok(checkLink(l).length, l);
+  assert.match(checkLink('https://xn--pple-43d.com')[0].title, /look-alike letters/); assert.match(checkLink('http://a%%b.com')[0].title, /broken address/);
   for (const l of ['https://online.zanaco.co.zm/x', 'https://portal.zra.org.zm']) assert.equal(checkLink(l).length, 0, l);
   assert.deepEqual(links('Mail me at a@shop.com or see bit.ly/abc.'), ['bit.ly/abc']);
 });

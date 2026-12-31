@@ -20,7 +20,7 @@ export function links(text) {
 const belongs = (host, domain) => host === domain || host.endsWith(`.${domain}`);
 
 export function checkLink(raw) {
-  let url; try { url = new URL(/^https?:/i.test(raw) ? raw : `http://${raw}`); } catch { return []; }
+  let url; try { url = new URL(/^https?:/i.test(raw) ? raw : `http://${raw}`); } catch { return [{ points: 4, title: 'A link has a broken address', why: 'Its name isn’t valid. Scammers sometimes do this to get past checks, so don’t open it.' }]; }
   const host = url.hostname.toLowerCase().replace(/^www\./, ''); const out = [];
   if (url.username) out.push({ points: 4, title: 'A link hides where it goes', why: `Everything before the @ is a trick. It really opens ${host}.` });
   if (/^\d+\.\d+\.\d+\.\d+$/.test(host)) out.push({ points: 3, title: 'A link uses numbers instead of a name', why: `Real companies don’t send links like ${host}.` });
